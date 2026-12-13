@@ -1,4 +1,8 @@
-# Tulip 2.1 · 16T pulley hub marking gauge
+# Tulip 2.1 · 16T pulley marking and setting tools
+
+[13 mm setting jigs for the 9.5 mm pulley](#set-the-pulley-on-the-3-mm-pin)
+
+## Marking gauge
 
 [Print the two-ended gauge](STLs/Tulip_16T_Hub_Gauge_2p4_1p6.stl) · [OpenSCAD source](CAD/Tulip_16T_Hub_Gauge.scad) · [Full-size diagram](images/hub-gauge.svg)
 
@@ -33,6 +37,32 @@ The shoulder is 1.0 + 6.9 = 7.9 mm from the outside of the thin flange. The 0.8 
 4. After the metal cools, deburr and clean it. Finish by hand, checking frequently with the **1.6** fork. When the metal rim is level with the top of that jaw, measure the overall width at several points around the rim. Check that the 3 mm bore remains clear.
 5. Dry-fit the first pulley on a straight pin without retaining compound. Check for wobble, free rotation and clearance to the joint, both belts and adjacent bearing stack. The original left and right assembly jigs have smaller pulley pockets. Do not force the 13 mm flange into them.
 
-This tool only establishes the marking and checking planes. See [Tulip's live idler manual, pages 13–16](../../../documentation/Manuals/Tulip%202.1%20Live%20Idlers%20Maunal%20v1.1.pdf) for the stock assembly. The gauge is separate from the FYSETC beam joint changes.
+## Set the pulley on the 3 mm pin
+
+[Print the 9.5 mm pair together](STLs/Setting_Jigs/Tulip_13mm_Live_Jigs_9p5mm_Pair.stl) or print just the [left](STLs/Setting_Jigs/Individual/Left_13mm_9p5mm.stl) or [right](STLs/Setting_Jigs/Individual/Right_13mm_9p5mm.stl) jig. Both have a 13.6 mm pocket for the 13 mm flange, a 3.5 mm through-hole for the pin and an 18 mm outer diameter. The side letters follow Tulip’s left and right joints.
+
+Print flat as supplied, pocket up, at 100% with no supports. For the 9.5 mm pair use a **0.20 mm first layer and 0.15 mm subsequent layers** without adaptive layer heights. Check on a flat surface with calipers before use.
+
+| Setting jig | Printed height | Pin end to seat | Pin end to belt center |
+| --- | ---: | ---: | ---: |
+| Left | 8.00 mm | 6.35 mm | 10.80 mm |
+| Right | 7.40 mm | 5.75 mm | 10.20 mm |
+
+![Section through both jigs with the thin factory flange down and the pin against a flat surface](images/setting-jigs.svg)
+
+The stock setting heights are nominally 5.8 mm and 5.2 mm. The stock pulley in the [Tulip manual, pages 13–16](../../../documentation/Manuals/Tulip%202.1%20Live%20Idlers%20Maunal%20v1.1.pdf) is modeled here as a symmetric 10 mm part, placing the belt center 5 mm from either end. On this prototype the belt center is 1.0 + 6.9/2 = 4.45 mm from the thin factory face. Both seats therefore rise by 0.55 mm. The face you filed stays on top, away from the seat.
+
+### Dry fit before bonding
+
+1. Check that the 13 mm flange sits flat and the pin slides through the jig. The 1 mm factory flange goes **down**, directly on the seat. Leave out the bearings, shims and spacer while setting the pulley. The bottom of the pin must touch the same flat work surface as the jig.
+2. With the pin still unbonded, confirm the short end projects 6.35 mm on the left or 5.75 mm on the right. Transfer the assembly carefully to the joint for a dry fit. Confirm the pulley spins true, the belt tracks on center and both belts clear the printed parts throughout travel.
+3. The nominal 9.5 mm pulley leaves 0.5 mm more axial space than the reference pulley. For the **installed stack only**, trial one extra 0.5 mm M3 shim on the thin-flange side if the measured end play calls for it. Keep the original spacer on the cut side. Check for binding and flange rub with the joint fastened. Confirm the shim count on the assembled joint before bonding.
+4. After confirming fit, remove the bearings and all stack hardware. For a close metal-on-metal slip fit, clean and dry both surfaces. Use a small film of [LOCTITE 648](https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf) on the mating area of the pin and inside the pulley bore. Twist together and seat promptly. Keep excess away from the printed jig and both bearing seats. Leave undisturbed on a flat surface for at least 24 hours at room temperature. Cure depends on the metals, clearance and temperature. Follow Henkel’s data sheet before loading.
+
+### Original setting heights
+
+[13 mm flange pair at stock setting heights](STLs/Setting_Jigs/Stock_Heights/Tulip_13mm_Stock_Height_Pair.stl) · Use this alternative only for a pulley whose belt center is 5.0 mm from the seated face. The printed heights are 7.4 mm left and 6.8 mm right, with 5.8 and 5.2 mm seats. Print this version at 0.20 mm throughout. Keep the two sets separate.
+
+The jigs adapt Tulip’s [Left Live Jig](../../../STLs/LIVE%20TULIP/Tools%20%28optional%29/Left%20Live%20Jig.stl) and [Right Live Jig](../../../STLs/LIVE%20TULIP/Tools%20%28optional%29/Right%20Live%20Jig.stl). All fits in this mod are model checks pending a physical test. The FYSETC beam joint changes are independent.
 
 Designed for kaibsora's build. Released under the [repository license](../../../LICENSE).

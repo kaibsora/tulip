@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1140" height="827" viewBox="0 0 1140 827" role="img" aria-labelledby="a b">
+  <title id="a">13 mm setting jigs for the shortened 9.5 mm pulley</title>
+  <desc id="b">Set the thin factory flange directly on the seat, with the cut face up. The pin tip touches the bench. Use no shims in the jig.</desc>
+  <rect width="1140" height="827" fill="#fff"/>
+  <g fill="#172e42" font-family="Arial, Helvetica, sans-serif">
+  <text x="28" y="43" font-size="28" font-weight="bold">Live idler setup · 9.5 mm pulley</text>
+  <text x="28" y="76" font-size="19">Set the pulley directly on the seat. Keep shims, spacers and bearings out of the jig.</text>
+  <g transform="translate(290,0)">
+    <rect x="-264" y="100" width="528" height="666" rx="16" fill="#f6f8fb" stroke="#d8e1e9"/>
+    <text x="-232" y="144" font-size="25" font-weight="bold" fill="#087768">Left jig</text>
+    <text x="232" y="144" text-anchor="end" font-size="18" fill="#087768">6.35 mm seat</text>
+    <g transform="translate(0 690) scale(18 -18)" stroke="#2d4659" stroke-width=".075" stroke-linejoin="round">
+      <path d="M-1.3 0H1.3L1.5 .2V29.8L1.3 30H-1.3L-1.5 29.8V.2Z" fill="#b5c3d2"/>
+      <g transform="translate(0 6.35)">
+        <g id="half-Left" fill="#087768">
+          <path d="M1.5 0H6.5V1H4.84V7.9H6.5V9.5H1.5Z" fill="#ddedf1"/>
+          <path d="M1.5 7.9H6.5V9.5H1.5Z" fill="#f3c481"/>
+          <path d="M1.5 0H6.5V1H1.5Z" fill="#80c9be"/>
+          <path d="M1.95 0H6.8V1.25L7.2 1.65H8.55L9 1.25V-5.95L8.55 -6.35H2.15L1.75 -5.95V-0.2Z"/>
+        </g>
+        <use xlink:href="#half-Left" transform="scale(-1 1)"/>
+      </g>
+    </g>
+    <g font-size="18">
+      <text x="-220" y="250" font-weight="bold">Cut face up</text>
+      <text x="-220" y="275">1.6 mm rim</text>
+      <path d="M-212 290H-150L-103 419.1" fill="none" stroke="#826038" stroke-width="2"/>
+      <circle cx="-103" cy="419.1" r="4" fill="#826038"/>
+      <text x="66" y="227">3 × 30 pin</text>
+      <path d="M60 220H28" stroke="#516b80" stroke-width="2"/>
+      <text x="67" y="315" fill="#087768" font-weight="bold">Factory flange</text>
+      <text x="67" y="339" fill="#087768">1.0 mm down</text>
+      <path d="M181 354V530.7L103 566.7" stroke="#087768" stroke-width="2" fill="none"/>
+      <circle cx="103" cy="566.7" r="4" fill="#087768"/>
+      <path d="M-180 495.6H137" stroke="#3f5063" stroke-width="1.8" stroke-dasharray="7 5"/>
+      <text x="-147" y="463.6" text-anchor="middle">Belt center</text>
+      <text x="-147" y="485.6" text-anchor="middle">10.80 mm</text>
+      <path d="M-222 691H222" stroke="#374f65" stroke-width="3"/>
+      <text x="0" y="731" text-anchor="middle" font-weight="bold">Pin and jig touch the same flat surface</text>
+      <text x="96" y="638.85" text-anchor="middle" font-weight="bold" fill="white">Left</text>
+    </g>
+  </g>
+  <g transform="translate(850,0)">
+    <rect x="-264" y="100" width="528" height="666" rx="16" fill="#f6f8fb" stroke="#d8e1e9"/>
+    <text x="-232" y="144" font-size="25" font-weight="bold" fill="#275c9d">Right jig</text>
+    <text x="232" y="144" text-anchor="end" font-size="18" fill="#275c9d">5.75 mm seat</text>
+    <g transform="translate(0 690) scale(18 -18)" stroke="#2d4659" stroke-width=".075" stroke-linejoin="round">
+      <path d="M-1.3 0H1.3L1.5 .2V29.8L1.3 30H-1.3L-1.5 29.8V.2Z" fill="#b5c3d2"/>
+      <g transform="translate(0 5.75)">
+        <g id="half-Right" fill="#275c9d">
+          <path d="M1.5 0H6.5V1H4.84V7.9H6.5V9.5H1.5Z" fill="#ddedf1"/>
+          <path d="M1.5 7.9H6.5V9.5H1.5Z" fill="#f3c481"/>
+          <path d="M1.5 0H6.5V1H1.5Z" fill="#80c9be"/>
+          <path d="M2.15 0H6.8V1.25L7.2 1.65H8.55L9 1.25V-5.35L8.55 -5.75H2.15L1.75 -5.35V-0.4Z"/>
+        </g>
+        <use xlink:href="#half-Right" transform="scale(-1 1)"/>
+      </g>
+    </g>
+    <g font-size="18">
+      <text x="-220" y="250" font-weight="bold">Cut face up</text>
+      <text x="-220" y="275">1.6 mm rim</text>
+      <path d="M-212 290H-150L-103 429.9" fill="none" stroke="#826038" stroke-width="2"/>
+      <circle cx="-103" cy="429.9" r="4" fill="#826038"/>
+      <text x="66" y="227">3 × 30 pin</text>
+      <path d="M60 220H28" stroke="#516b80" stroke-width="2"/>
+      <text x="67" y="315" fill="#087768" font-weight="bold">Factory flange</text>
+      <text x="67" y="339" fill="#087768">1.0 mm down</text>
+      <path d="M181 354V541.5L103 577.5" stroke="#087768" stroke-width="2" fill="none"/>
+      <circle cx="103" cy="577.5" r="4" fill="#087768"/>
+      <path d="M-180 506.4H137" stroke="#3f5063" stroke-width="1.8" stroke-dasharray="7 5"/>
+      <text x="-147" y="474.4" text-anchor="middle">Belt center</text>
+      <text x="-147" y="496.4" text-anchor="middle">10.20 mm</text>
+      <path d="M-222 691H222" stroke="#374f65" stroke-width="3"/>
+      <text x="0" y="731" text-anchor="middle" font-weight="bold">Pin and jig touch the same flat surface</text>
+      <text x="96" y="644.25" text-anchor="middle" font-weight="bold" fill="white">Right</text>
+    </g>
+  </g>
+  <text x="570" y="803" text-anchor="middle" font-size="18" fill="#425b71">Both pockets are 13.6 mm across. Check alignment and clearance before bonding.</text>
+  </g>
+</svg>
