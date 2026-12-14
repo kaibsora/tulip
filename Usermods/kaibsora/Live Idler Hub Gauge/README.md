@@ -1,5 +1,9 @@
 # Tulip 2.1 · 16T pulley tools
 
+**[New donor flange hand-fit seat](Flange-seat.md)** · [Printable STL](STLs/Tulip_16T_Flange_Seat.stl) · [Bench setup](images/flange-seat.svg)
+
+A thin donor ring was removed and reported to sit flat and slip over the tested stub by hand. Check that fit dry before considering retention. The new seat is only a hand-alignment aid.
+
 **[Donor flange alignment fork and bench fit check](Flange-alignment.md)** · [6 mm STL](STLs/Tulip_16T_Alignment_Fork_6mm.stl) · [¼ inch STL](STLs/Tulip_16T_Alignment_Fork_1-4in.stl)
 
 > [!WARNING]
