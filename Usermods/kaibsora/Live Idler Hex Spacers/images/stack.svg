@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" role="img" aria-labelledby="title desc">
+  <title id="title">Uncut 16-tooth idler, 4.45 mm dry-fit stack</title>
+  <desc id="desc">From the factory end, add a 0.55 mm shim, the 14 mm pulley with hub facing the spacer, and a 4.45 mm hex spacer. Retain the two original end shims outside this drawing.</desc>
+  <defs>
+    <pattern id="teeth" width="8" height="17" patternUnits="userSpaceOnUse">
+      <rect width="8" height="17" fill="#cdd9e4"/>
+      <rect width="8" height="5" fill="#8b9eb3"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="410" rx="14" fill="#f5f8fb"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#1f354c">
+    <text x="28" y="34" font-size="21" font-weight="bold">16T live XY idler   /   4.45 mm dry fit</text>
+    <text x="28" y="59" font-size="15">Side view. The stock end shims and bearings are omitted.</text>
+    <g stroke="#465c72" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M220 210 H700" stroke="#91a6ba" stroke-dasharray="9 6"/>
+      <rect x="270" y="150" width="11" height="120" fill="#f6bb56" stroke="#995606"/>
+      <rect x="281" y="80" width="20" height="260" rx="2" fill="#b9c8d8"/>
+      <rect x="301" y="115" width="138" height="190" fill="url(#teeth)"/>
+      <rect x="439" y="80" width="20" height="260" rx="2" fill="#b9c8d8"/>
+      <rect x="459" y="129.5" width="102" height="161" fill="#d9e3ec"/>
+      <circle cx="506" cy="210" r="28" fill="#62788c"/>
+      <path d="M561 150 Q580 142 588 133 H623 Q631 142 650 150 V270 Q631 278 623 287 H588 Q580 278 561 270Z" fill="#16807b" stroke="#075754"/>
+      <path d="M561 174 H650 M561 246 H650" stroke="#8bd9ca"/>
+      <path d="M291 93 H195 L177 112 H28 M449 85 H688 L715 112 H890 M506 143 L533 110 H679 M370 300 V319 H28" fill="none"/>
+      <path d="M275.5 185 H28" stroke="#995606"/>
+      <path d="M609 210 H890" stroke="#075754"/>
+      <path d="M270 352 V367 M650 352 V367 M270 360 H650" fill="none"/>
+    </g>
+    <g font-size="16" font-weight="bold">
+      <text x="28" y="104">Factory flange</text>
+      <text x="28" y="176" fill="#914e00">Extra 0.55 mm shim</text>
+      <text x="28" y="311">6.9 mm belt channel</text>
+      <text x="890" y="104" text-anchor="end">Donor flange</text>
+      <text x="540" y="104">Ø8.05 hub</text>
+      <text x="890" y="200" text-anchor="end" fill="#075754">4.45 mm hex spacer</text>
+      <text x="460" y="391" text-anchor="middle">19 mm including the uncut 14 mm pulley</text>
+    </g>
+  </g>
+</svg>
