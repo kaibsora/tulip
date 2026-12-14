@@ -1,4 +1,11 @@
-# Tulip 2.1 · 16T pulley marking, holding and setting tools
+# Tulip 2.1 · 16T pulley tools
+
+**[Donor flange alignment fork and bench fit check](Flange-alignment.md)** · [6 mm STL](STLs/Tulip_16T_Alignment_Fork_6mm.stl) · [¼ inch STL](STLs/Tulip_16T_Alignment_Fork_1-4in.stl)
+
+> [!WARNING]
+> The hub and flange of the tested 13 mm set-screw pulley separated before the hacksaw cut was complete. Only 1.2 mm of uninterrupted stub was measured beside the teeth. The old cut plan assumes 1.6 mm of solid material there. **Do not use the cutting or 9.5 mm finishing instructions below for this pulley.** The separated flange and the new alignment gauge do not establish that a replacement ring will stay attached.
+
+## Earlier prototype notes
 
 [Hand hacksaw vise inserts](#hold-the-pulley-in-a-bench-vise) · [13 mm setting jigs for the 9.5 mm pulley](#set-the-pulley-on-the-3-mm-pin)
 

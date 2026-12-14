@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 684" width="1240" height="684" role="img" aria-labelledby="name desc">
+<title id="name">Tulip 16T donor flange alignment fork</title>
+<desc id="desc">Print with the wider slot facing up. Turn the fork over so the shallow lip locates on the flange, and align a flat-ended metal pusher. Slide the fork off before applying force. This is a bench fit check.</desc>
+<defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#18384a;font-size:19px}
+.head{font-size:24px;font-weight:700}.bold{font-weight:700}
+.small{font-size:17px;fill:#36576a}.num{fill:#fff;font-size:19px;font-weight:700}
+.rule{fill:none;stroke:#36576a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</defs>
+<rect width="1240" height="684" rx="14" fill="#eff4f6"/>
+<rect width="1240" height="85" fill="#153447"/>
+<text x="36" y="53" style="font-size:31px;font-weight:bold;fill:#fff">16T donor flange   /   Alignment fork</text>
+<text x="1203" y="51" text-anchor="end" style="font-weight:bold;fill:#9deadd">TULIP 2.1    •    SETUP ONLY</text>
+<rect x="24" y="107" width="609" height="380" rx="15" fill="#fff"/>
+<rect x="653" y="107" width="563" height="380" rx="15" fill="#fff"/>
+<text x="48" y="148" class="head">A   Print with the pocket up</text>
+<text x="676" y="148" class="head">B   Flip over for the fit check</text>
+<text x="48" y="184" class="small">One notch for 6 mm    /    Two notches for ¼ inch</text>
+<g stroke="#135970" stroke-width="2" stroke-linejoin="round"><polygon fill="#c9eced" points="593.4,368 593.4,335.8 586.04,328.44 506,328.44 504.56,328.4 503.11,328.3 501.68,328.12 500.26,327.87 498.85,327.56 497.45,327.17 496.08,326.72 494.73,326.2 493.41,325.61 492.12,324.96 490.86,324.25 489.64,323.48 488.46,322.65 487.32,321.76 486.23,320.81 485.18,319.82 484.19,318.77 483.24,317.68 482.35,316.54 481.52,315.36 480.75,314.14 480.04,312.88 479.39,311.59 478.8,310.27 478.28,308.92 477.83,307.55 477.44,306.15 477.13,304.74 476.88,303.32 476.7,301.89 476.6,300.44 476.56,299 476.6,297.56 476.7,296.11 476.88,294.68 477.13,293.26 477.44,291.85 477.83,290.45 478.28,289.08 478.8,287.73 479.39,286.41 480.04,285.12 480.75,283.86 481.52,282.64 482.35,281.46 483.24,280.32 484.19,279.23 485.18,278.18 486.23,277.19 487.32,276.24 488.46,275.35 489.64,274.52 490.86,273.75 492.12,273.04 493.41,272.39 494.73,271.8 496.08,271.28 497.45,270.83 498.85,270.44 500.26,270.13 501.68,269.88 503.11,269.7 504.56,269.6 506,269.56 586.04,269.56 593.4,262.2 593.4,230 593.4,216.2 579.6,202.4 414,202.4 368,243.8 322,243.8 308.2,257.6 294.4,243.8 119.6,243.8 92,271.4 92,326.6 119.6,354.2 368,354.2 414,395.6 579.6,395.6 593.4,381.8"/>
+<polygon fill="#34899c" points="593.4,368 586.04,360.64 506,360.64 502.98,360.57 499.96,360.34 496.96,359.97 493.97,359.46 491.02,358.79 488.11,357.99 485.23,357.04 482.41,355.95 479.65,354.72 476.94,353.36 474.31,351.87 471.75,350.25 469.28,348.51 466.9,346.65 464.61,344.67 462.41,342.59 460.33,340.39 458.35,338.1 456.49,335.72 454.75,333.25 453.13,330.69 451.64,328.06 450.28,325.35 449.05,322.59 447.96,319.77 447.01,316.89 446.21,313.98 445.54,311.03 445.03,308.04 444.66,305.04 444.43,302.02 444.36,299 444.43,295.98 444.66,292.96 445.03,289.96 445.54,286.97 446.21,284.02 447.01,281.11 447.96,278.23 449.05,275.41 450.28,272.65 451.64,269.94 453.13,267.31 454.75,264.75 456.49,262.28 458.35,259.9 460.33,257.61 462.41,255.41 464.61,253.33 466.9,251.35 469.28,249.49 471.75,247.75 474.31,246.13 476.94,244.64 479.65,243.28 482.41,242.05 485.23,240.96 488.11,240.01 491.02,239.21 493.97,238.54 496.96,238.03 499.96,237.66 502.98,237.43 506,237.36 586.04,237.36 593.4,230 593.4,216.2 579.6,202.4 414,202.4 368,243.8 322,243.8 308.2,257.6 294.4,243.8 119.6,243.8 92,271.4 92,326.6 119.6,354.2 368,354.2 414,395.6 579.6,395.6 593.4,381.8"/>
+</g>
+<path d="M164 309H360" stroke="#b9f0ec" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="264" y="292" text-anchor="middle" style="font-size:18px;fill:white;font-weight:bold">PULL HANDLE</text>
+<path d="M58 345h34m-34 0 11-8m-11 8 11 8" fill="none" stroke="#125d76" stroke-width="3"/>
+<path d="M506 342L365 424H235" class="rule"/><circle cx="506" cy="342" r="4" fill="#173448"/>
+<text x="49" y="430" class="bold">13.4 mm pocket</text>
+<text x="49" y="461" class="small">The narrow through-slot faces the bed.</text>
+<g stroke="#235468" stroke-width="1.8" stroke-linejoin="round"><polygon fill="#34899c" points="866.8,334 866.8,250 713.5,250 713.5,346.6 793.3,346.6 793.3,334"/>
+<polygon fill="#93aabd" points="902.5,336.1 847.9,336.1 847.9,355 832.36,355 832.36,407.5 902.5,407.5"/>
+<rect x="797.5" y="334" width="50.4" height="21" fill="#ffd297"/>
+<polygon fill="#34899c" points="1001.2,334 1001.2,250 1154.5,250 1154.5,346.6 1074.7,346.6 1074.7,334"/>
+<polygon fill="#93aabd" points="965.5,336.1 1020.1,336.1 1020.1,355 1035.64,355 1035.64,407.5 965.5,407.5"/>
+<rect x="1020.1" y="334" width="50.4" height="21" fill="#ffd297"/>
+<rect x="871" y="205.9" width="126" height="130.2" fill="#c9d4df"/>
+</g>
+<text x="934" y="188" text-anchor="middle" class="small">6 mm metal pusher shown</text>
+<path d="M934 194V399" stroke="#235468" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="792" y="299" text-anchor="middle" style="fill:#fff;font-weight:700;font-size:17px">PRINT</text>
+<text x="1077" y="299" text-anchor="middle" style="fill:#fff;font-weight:700;font-size:17px">PRINT</text>
+<path d="M820 345L779 385H747" class="rule"/><circle cx="820" cy="345" r="3" fill="#18384a"/>
+<text x="685" y="391" class="small">Rim</text>
+<text x="934" y="439" text-anchor="middle" class="bold">Keep the metal tip inside the seam.</text>
+<text x="934" y="465" text-anchor="middle" class="small">Section view only. Support tooling omitted.</text>
+<rect x="24" y="510" width="1192" height="148" fill="#fff2df" rx="14"/>
+<text x="49" y="549" style="font-weight:bold;font-size:22px;fill:#973b0e">Remove the entire fork before applying any force.</text>
+<text x="49" y="587">Slide the handle straight back. The metal pusher and pulley must stay independently aligned.</text>
+<text x="49" y="622">Stop if the guide binds, the tooling shifts or the flange shows a rolled lip or staking marks.</text>
+</svg>
